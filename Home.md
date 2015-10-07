@@ -8,6 +8,6 @@ Athena is a turn-based strategy game with a focus on town building and terrain m
 Information on Athena:
 ----------------------
 
-[Gameplay]
+[[Gameplay]]
 [Engine Design]
 [Contributing and Code Style]
