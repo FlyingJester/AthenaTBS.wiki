@@ -9,5 +9,7 @@ Information on Athena:
 ----------------------
 
 [[Gameplay]]
-[Engine Design]
-[Contributing and Code Style]
+
+[[Engine Design]]
+
+[[Contributing and Code Style]]
