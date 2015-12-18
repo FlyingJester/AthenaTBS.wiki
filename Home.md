@@ -13,3 +13,5 @@ Information on Athena:
 [[Engine Design]]
 
 [[Contributing and Code Style]]
+
+[[Adding Features]]
