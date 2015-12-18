@@ -21,3 +21,4 @@ Other than that, some general guidelines:
  * Use underscore_seperated_names for variables, prefixed with `athena_` when `extern`'ed.
  * Use athena_underscore_seperated_names for static functions
  * Every variable should be as const as possible. This means you should prefer (when dealing with pointers in particular) constant pointers to constant data wherever possible. The idea is that we should be using as const variables as possible until there is a reason to make them not const.
+ * Just try to be consistent with how the file is already written
