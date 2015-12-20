@@ -35,7 +35,7 @@ The following table shows our current architecture support:
 
 | Coponent | Windows | Haiku                         | Linux               | OpenBSD             | FreeBSD             | OS X                          |
 |---------|---------|-------------------------------|---------------------|---------------------|---------------------|-------------------------------|
-| Window  | SDL2    | Native                        | X11                 | X11                 | X11                 | SDL2 or X11                   |
+| Window  | SDL2    | Native or SDL2                | SDL2 or X11         | SDL2 or X11         | SDL2 or X11                  | SDL2 or X11                   |
 | Audio   | OpenAL  | OpenAL                        | OpenAL or sndio     | sndio               | OpenAL              | OpenAL                        |
 | Thread  | Native  | Native or pthread             | pthread             | pthread             | pthread             | Native or pthread             |
 | Time    | Native  | Native or usleep or nanosleep | nanosleep or usleep | nanosleep or usleep | nanosleep or usleep | Native or usleep or nanosleep |
