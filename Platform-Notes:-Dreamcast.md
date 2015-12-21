@@ -1,6 +1,6 @@
 As a just-for-fun project, there is a little work to support the Dreamcast as a target for Athena. Do not complain when this doesn't work, it's just an idea, and has basically no support in Athena.
 
-The two main efforts this requires is wrapping some standard library functions (notable the stdio functions), standard allocators, and making the code endian-clean.
+The two main efforts this requires is wrapping some standard library functions (notable the stdio functions), standard allocators, and making the code 32-bit friendly (since we basically only target 64-bit systems otherwise).
 
 We intend to use libdream (even though the cool kids are using KallistiOS nowadays), as well as newlib 2.0.0 to accomplish this. Functions like puts, printf, and other printing functions will dump to the serial port, and we should look at stealing NewOS or KallistiOS's malloc/free, or implementing our own.
 
