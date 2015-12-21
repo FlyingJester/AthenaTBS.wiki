@@ -4,7 +4,9 @@ The two main efforts this requires is wrapping some standard library functions (
 
 We intend to use libdream (even though the cool kids are using KallistiOS nowadays), as well as newlib 2.0.0 to accomplish this. Functions like puts, printf, and other printing functions will dump to the serial port, and we should look at stealing NewOS or KallistiOS's malloc/free, or implementing our own.
 
-Athena is written in such a way we can run the UI and the server on the same thread, so we can use the dummy backend of libyyymonitor without worry.
+Athena is written in such a way we can run the UI and the server on the same thread, so we can use the dummy backend of libyyymonitor without worry, and we won't need a threading implementation.
+
+KallistiOS already has ports of every library we need (Opus has just been added). We can't actually use their ports without using KOS, but it at least provides us an example for the libraries.
 
 The ng audio api (a part of the DirectX audio effort) will supply at least some of the audio callback setup we will want for the Dreamcast.
 
