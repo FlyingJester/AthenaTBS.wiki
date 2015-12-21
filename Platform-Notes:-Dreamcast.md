@@ -12,6 +12,4 @@ The ng audio api (a part of the DirectX audio effort) will supply at least some 
 
 Currently we expect to use an actual sh4-elf-gcc toolchain with GCC 5.1, rather than a sh-elf-gcc one with GCC 3 or GCC 4.2. This means the following command is needed to build Athena for Dreamcast:
 
-`scons --tool-prefix=sh4-elf --extra-cc-flags="-m4 -Wa,--big, -mb"`
-
-Note the -Wa,--big and -mb. Since we are opting for a sh4-elf freestanding build, we need to specify that we are building big-endian. If you do not specify this you won't get an error until very, very late in the build process, since we need to build statically for a self-hosted environment, and the GNU tools won't warn you until you are building the final executable.
+`scons --tool-prefix=sh4-elf
